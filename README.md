@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sliding Window
 |  |
 | ------- |
+| [0239-sliding-window-maximum](https://github.com/KeerthikaDuddupudi/Leetcode/tree/master/0239-sliding-window-maximum) |
 | [0632-smallest-range-covering-elements-from-k-lists](https://github.com/KeerthikaDuddupudi/Leetcode/tree/master/0632-smallest-range-covering-elements-from-k-lists) |
 | [0904-fruit-into-baskets](https://github.com/KeerthikaDuddupudi/Leetcode/tree/master/0904-fruit-into-baskets) |
 | [1208-get-equal-substrings-within-budget](https://github.com/KeerthikaDuddupudi/Leetcode/tree/master/1208-get-equal-substrings-within-budget) |
@@ -34,6 +35,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/KeerthikaDuddupudi/Leetcode/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0134-gas-station](https://github.com/KeerthikaDuddupudi/Leetcode/tree/master/0134-gas-station) |
 | [0135-candy](https://github.com/KeerthikaDuddupudi/Leetcode/tree/master/0135-candy) |
+| [0239-sliding-window-maximum](https://github.com/KeerthikaDuddupudi/Leetcode/tree/master/0239-sliding-window-maximum) |
 | [0283-move-zeroes](https://github.com/KeerthikaDuddupudi/Leetcode/tree/master/0283-move-zeroes) |
 | [0303-range-sum-query-immutable](https://github.com/KeerthikaDuddupudi/Leetcode/tree/master/0303-range-sum-query-immutable) |
 | [0304-range-sum-query-2d-immutable](https://github.com/KeerthikaDuddupudi/Leetcode/tree/master/0304-range-sum-query-2d-immutable) |
@@ -219,10 +221,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Queue
 |  |
 | ------- |
+| [0239-sliding-window-maximum](https://github.com/KeerthikaDuddupudi/Leetcode/tree/master/0239-sliding-window-maximum) |
 | [0918-maximum-sum-circular-subarray](https://github.com/KeerthikaDuddupudi/Leetcode/tree/master/0918-maximum-sum-circular-subarray) |
 ## Monotonic Queue
 |  |
 | ------- |
+| [0239-sliding-window-maximum](https://github.com/KeerthikaDuddupudi/Leetcode/tree/master/0239-sliding-window-maximum) |
 | [0918-maximum-sum-circular-subarray](https://github.com/KeerthikaDuddupudi/Leetcode/tree/master/0918-maximum-sum-circular-subarray) |
 ## Binary Search
 |  |
@@ -255,6 +259,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Heap (Priority Queue)
 |  |
 | ------- |
+| [0239-sliding-window-maximum](https://github.com/KeerthikaDuddupudi/Leetcode/tree/master/0239-sliding-window-maximum) |
 | [0502-ipo](https://github.com/KeerthikaDuddupudi/Leetcode/tree/master/0502-ipo) |
 | [0621-task-scheduler](https://github.com/KeerthikaDuddupudi/Leetcode/tree/master/0621-task-scheduler) |
 | [0632-smallest-range-covering-elements-from-k-lists](https://github.com/KeerthikaDuddupudi/Leetcode/tree/master/0632-smallest-range-covering-elements-from-k-lists) |
@@ -263,4 +268,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0621-task-scheduler](https://github.com/KeerthikaDuddupudi/Leetcode/tree/master/0621-task-scheduler) |
+## Range Minimum/Maximum Query
+|  |
+| ------- |
+| [0239-sliding-window-maximum](https://github.com/KeerthikaDuddupudi/Leetcode/tree/master/0239-sliding-window-maximum) |
 <!---LeetCode Topics End-->
