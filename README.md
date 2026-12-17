@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0076-minimum-window-substring](https://github.com/KeerthikaDuddupudi/Leetcode/tree/master/0076-minimum-window-substring) |
 | [0151-reverse-words-in-a-string](https://github.com/KeerthikaDuddupudi/Leetcode/tree/master/0151-reverse-words-in-a-string) |
 | [0402-remove-k-digits](https://github.com/KeerthikaDuddupudi/Leetcode/tree/master/0402-remove-k-digits) |
+| [0415-add-strings](https://github.com/KeerthikaDuddupudi/Leetcode/tree/master/0415-add-strings) |
 | [0443-string-compression](https://github.com/KeerthikaDuddupudi/Leetcode/tree/master/0443-string-compression) |
 | [0763-partition-labels](https://github.com/KeerthikaDuddupudi/Leetcode/tree/master/0763-partition-labels) |
 | [0844-backspace-string-compare](https://github.com/KeerthikaDuddupudi/Leetcode/tree/master/0844-backspace-string-compare) |
@@ -169,6 +170,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [0415-add-strings](https://github.com/KeerthikaDuddupudi/Leetcode/tree/master/0415-add-strings) |
 | [0682-baseball-game](https://github.com/KeerthikaDuddupudi/Leetcode/tree/master/0682-baseball-game) |
 | [0844-backspace-string-compare](https://github.com/KeerthikaDuddupudi/Leetcode/tree/master/0844-backspace-string-compare) |
 ## Quicksort
@@ -224,6 +226,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0069-sqrtx](https://github.com/KeerthikaDuddupudi/Leetcode/tree/master/0069-sqrtx) |
+| [0415-add-strings](https://github.com/KeerthikaDuddupudi/Leetcode/tree/master/0415-add-strings) |
 | [0523-continuous-subarray-sum](https://github.com/KeerthikaDuddupudi/Leetcode/tree/master/0523-continuous-subarray-sum) |
 | [1248-count-number-of-nice-subarrays](https://github.com/KeerthikaDuddupudi/Leetcode/tree/master/1248-count-number-of-nice-subarrays) |
 ## Pigeonhole Principle
