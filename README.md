@@ -41,6 +41,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0045-jump-game-ii](https://github.com/KeerthikaDuddupudi/Leetcode/tree/master/0045-jump-game-ii) |
 | [0049-group-anagrams](https://github.com/KeerthikaDuddupudi/Leetcode/tree/master/0049-group-anagrams) |
 | [0055-jump-game](https://github.com/KeerthikaDuddupudi/Leetcode/tree/master/0055-jump-game) |
+| [0056-merge-intervals](https://github.com/KeerthikaDuddupudi/Leetcode/tree/master/0056-merge-intervals) |
 | [0075-sort-colors](https://github.com/KeerthikaDuddupudi/Leetcode/tree/master/0075-sort-colors) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/KeerthikaDuddupudi/Leetcode/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0134-gas-station](https://github.com/KeerthikaDuddupudi/Leetcode/tree/master/0134-gas-station) |
@@ -129,6 +130,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0018-4sum](https://github.com/KeerthikaDuddupudi/Leetcode/tree/master/0018-4sum) |
 | [0049-group-anagrams](https://github.com/KeerthikaDuddupudi/Leetcode/tree/master/0049-group-anagrams) |
+| [0056-merge-intervals](https://github.com/KeerthikaDuddupudi/Leetcode/tree/master/0056-merge-intervals) |
 | [0075-sort-colors](https://github.com/KeerthikaDuddupudi/Leetcode/tree/master/0075-sort-colors) |
 | [0435-non-overlapping-intervals](https://github.com/KeerthikaDuddupudi/Leetcode/tree/master/0435-non-overlapping-intervals) |
 | [0452-minimum-number-of-arrows-to-burst-balloons](https://github.com/KeerthikaDuddupudi/Leetcode/tree/master/0452-minimum-number-of-arrows-to-burst-balloons) |
@@ -182,6 +184,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Quicksort
 |  |
 | ------- |
+| [0056-merge-intervals](https://github.com/KeerthikaDuddupudi/Leetcode/tree/master/0056-merge-intervals) |
 | [0075-sort-colors](https://github.com/KeerthikaDuddupudi/Leetcode/tree/master/0075-sort-colors) |
 ## Bubble Sort
 |  |
