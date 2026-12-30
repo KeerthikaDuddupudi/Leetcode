@@ -31,6 +31,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/KeerthikaDuddupudi/Leetcode/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/KeerthikaDuddupudi/Leetcode/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/KeerthikaDuddupudi/Leetcode/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
+| [2009-minimum-number-of-operations-to-make-array-continuous](https://github.com/KeerthikaDuddupudi/Leetcode/tree/master/2009-minimum-number-of-operations-to-make-array-continuous) |
 ## Array
 |  |
 | ------- |
@@ -87,6 +88,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/KeerthikaDuddupudi/Leetcode/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [1710-maximum-units-on-a-truck](https://github.com/KeerthikaDuddupudi/Leetcode/tree/master/1710-maximum-units-on-a-truck) |
 | [1732-find-the-highest-altitude](https://github.com/KeerthikaDuddupudi/Leetcode/tree/master/1732-find-the-highest-altitude) |
+| [2009-minimum-number-of-operations-to-make-array-continuous](https://github.com/KeerthikaDuddupudi/Leetcode/tree/master/2009-minimum-number-of-operations-to-make-array-continuous) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/KeerthikaDuddupudi/Leetcode/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2144-minimum-cost-of-buying-candies-with-discount](https://github.com/KeerthikaDuddupudi/Leetcode/tree/master/2144-minimum-cost-of-buying-candies-with-discount) |
 | [2215-find-the-difference-of-two-arrays](https://github.com/KeerthikaDuddupudi/Leetcode/tree/master/2215-find-the-difference-of-two-arrays) |
@@ -241,6 +243,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1248-count-number-of-nice-subarrays](https://github.com/KeerthikaDuddupudi/Leetcode/tree/master/1248-count-number-of-nice-subarrays) |
 | [1636-sort-array-by-increasing-frequency](https://github.com/KeerthikaDuddupudi/Leetcode/tree/master/1636-sort-array-by-increasing-frequency) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/KeerthikaDuddupudi/Leetcode/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
+| [2009-minimum-number-of-operations-to-make-array-continuous](https://github.com/KeerthikaDuddupudi/Leetcode/tree/master/2009-minimum-number-of-operations-to-make-array-continuous) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/KeerthikaDuddupudi/Leetcode/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2215-find-the-difference-of-two-arrays](https://github.com/KeerthikaDuddupudi/Leetcode/tree/master/2215-find-the-difference-of-two-arrays) |
 ## Math
@@ -291,6 +294,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1208-get-equal-substrings-within-budget](https://github.com/KeerthikaDuddupudi/Leetcode/tree/master/1208-get-equal-substrings-within-budget) |
 | [1482-minimum-number-of-days-to-make-m-bouquets](https://github.com/KeerthikaDuddupudi/Leetcode/tree/master/1482-minimum-number-of-days-to-make-m-bouquets) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/KeerthikaDuddupudi/Leetcode/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
+| [2009-minimum-number-of-operations-to-make-array-continuous](https://github.com/KeerthikaDuddupudi/Leetcode/tree/master/2009-minimum-number-of-operations-to-make-array-continuous) |
 ## Newton's Method
 |  |
 | ------- |
